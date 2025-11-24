@@ -1,16 +1,14 @@
-## Hi there 👋
+**Hi, I'm Pankaj Yadav**
 
-<!--
-**insightsbypankaj/insightsbypankaj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst | Python • SQL • Power BI • Excel | Machine Learning Enthusiast
+I’m a Mechanical Engineer turned Data Analyst with hands-on experience in data cleaning, visualization, feature engineering, and model building.
+I love solving real-world problems using data and creating portfolio projects that show measurable impact.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ **Skills & Tools**
+ 
+Programming: Python (Pandas, NumPy, Matplotlib, Seaborn)
+Databases: SQL (Joins, CTEs, Window Functions), MySQL
+Analytics Tools: Power BI, Excel (Pivot Tables, Dashboards, VLOOKUP)
+Machine Learning: Regression, Classification, Logistic Regression, Statistical Modelling
+APIs & Automation: yFinance, Google Sheets API
+Version Control: Git, GitHub
